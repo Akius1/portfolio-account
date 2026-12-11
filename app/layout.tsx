@@ -19,26 +19,26 @@ const syne = Syne({
 });
 
 export const metadata: Metadata = {
-  title: "Andrew Urom - Senior Frontend Engineer",
+  title: "Andrew Urom - Product Engineer, AI Agent Evaluation",
   description:
-    "Andrew Urom - Senior Frontend Engineer based in Lagos, Nigeria. 6+ years building TypeScript and React products at Interswitch Group, Access Bank, and Africa Prudential.",
+    "Andrew Urom, Lagos, Nigeria. 7 years building products at Interswitch, Access Bank and AlafiaMart. Builds RL benchmark environments and Python graders that evaluate AI coding and research agents.",
   keywords:
-    "Andrew Urom, andrewurom, Senior Frontend Engineer, React Developer Nigeria, TypeScript Engineer",
+    "Andrew Urom, andrewurom, Product Engineer, AI Agent Evaluation, RL Environments, LLM Evals, React Developer Nigeria, TypeScript Engineer",
   authors: [{ name: "Andrew Urom" }],
   metadataBase: new URL("https://andrewurom.com"),
   openGraph: {
     type: "website",
-    title: "Andrew Urom — Senior Frontend Engineer",
+    title: "Andrew Urom - Product Engineer, AI Agent Evaluation",
     description:
-      "6+ years crafting high-performance TypeScript & React products at scale.",
+      "7 years building products at Interswitch, Access Bank and AlafiaMart. Builds RL benchmark environments and Python graders that evaluate AI coding and research agents.",
     images: ["/assets/images/andrew-profile.jpg"],
     url: "https://andrewurom.com",
     siteName: "Andrew Urom Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Andrew Urom — Senior Frontend Engineer",
-    description: "6+ years building TypeScript & React products at scale.",
+    title: "Andrew Urom - Product Engineer, AI Agent Evaluation",
+    description: "7 years building products at Interswitch, Access Bank and AlafiaMart. Builds RL benchmark environments and Python graders that evaluate AI coding and research agents.",
     images: ["/assets/images/andrew-profile.jpg"],
   },
   verification: {
@@ -70,8 +70,8 @@ export default function RootLayout({
               name: "Andrew Urom",
               url: "https://andrewurom.com",
               image: "https://andrewurom.com/assets/images/andrew-profile.jpg",
-              jobTitle: "Senior Frontend Engineer",
-              worksFor: { "@type": "Organization", name: "Interswitch Group" },
+              jobTitle: "Product Engineer, AI Agent Evaluation",
+              worksFor: { "@type": "Organization", name: "AlafiaMart" },
               address: { "@type": "PostalAddress", addressLocality: "Lagos", addressCountry: "NG" },
               email: "andrewurom@gmail.com",
               sameAs: [
