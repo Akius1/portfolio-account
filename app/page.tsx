@@ -75,16 +75,17 @@ export default function Home() {
               <span className="name-line accent-line" data-text="Urom">Urom</span>
             </h1>
             <p className="hero-role reveal-up">
-              <span className="role-text">Full Stack Product Engineer</span>
+              <span className="role-text">Product Engineer</span>
+              <span className="role-separator">·</span>
+              <span className="role-text">AI Agent Evaluation</span>
               <span className="role-separator">·</span>
               <span className="role-text">Fintech</span>
-              <span className="role-separator">·</span>
-              <span className="role-text">AI-Native</span>
             </p>
             <p className="hero-bio reveal-up">
-              6+ years building fintech products at scale: from Nigeria&apos;s largest payment
-              network processing <strong>30M+ daily transactions</strong> to AI-native applications
-              serving millions of users.
+              7 years building products at scale, from Nigeria&apos;s largest payment network to
+              AI-native apps. Today I lead engineering at <strong>AlafiaMart</strong> and build
+              <strong> RL benchmark environments and Python graders</strong> that evaluate AI coding
+              and research agents for Turing and Mercor.
             </p>
             <div className="hero-actions reveal-up">
               <a href="#projects" className="btn btn-primary magnetic">View My Work</a>
@@ -92,7 +93,7 @@ export default function Home() {
             </div>
             <div className="hero-stats reveal-up">
               <div className="stat">
-                <span className="stat-num" data-count="6">0</span><span className="stat-plus">+</span>
+                <span className="stat-num" data-count="7">0</span><span className="stat-plus">+</span>
                 <span className="stat-label">Years Exp.</span>
               </div>
               <div className="stat-divider" />
@@ -131,11 +132,11 @@ export default function Home() {
                 <div className="fc-dot green" />
                 <span className="fc-label">Currently at</span>
               </div>
-              <div className="fc-company">Interswitch Group</div>
-              <div className="fc-title">Senior Software Engineer</div>
-              <div className="fc-meta">Sep 2023 - Present · Lagos, NG</div>
+              <div className="fc-company">AlafiaMart · Turing</div>
+              <div className="fc-title">Team Lead · AI Benchmark Engineer</div>
+              <div className="fc-meta">Jul 2026 - Present · Remote</div>
               <div className="fc-tags">
-                <span>React</span><span>TypeScript</span><span>Next.js</span>
+                <span>Next.js</span><span>Python</span><span>Agent Evals</span>
               </div>
             </div>
 
@@ -179,7 +180,7 @@ export default function Home() {
                 <span className="sp sp-react">React 18</span>
                 <span className="sp sp-next">Next.js</span>
                 <span className="sp sp-ai">Claude API</span>
-                <span className="sp sp-node">Node.js</span>
+                <span className="sp sp-node">Python</span>
                 <span className="sp sp-tail">PostgreSQL</span>
               </div>
             </div>
@@ -190,11 +191,11 @@ export default function Home() {
 
         <div className="hero-marquee">
           <div className="marquee-track">
-            {["React 18","TypeScript","Next.js","Node.js","PostgreSQL","Claude API","AWS","Docker","GraphQL","Redis","React Native","Storybook","GitHub Actions","Fintech","RAG Pipelines","Micro-frontends"].flatMap((t, i) => [
+            {["RL Environments","Agent Evals","Python Graders","LLM-as-Judge","Claude API","React 19","TypeScript","Next.js","Node.js","PostgreSQL","Docker","GitHub Actions","React Native","Fintech"].flatMap((t, i) => [
               <span key={`a-${i}`}>{t}</span>,
               <span key={`s-${i}`} className="sep">·</span>,
             ])}
-            {["React 18","TypeScript","Next.js","Node.js","PostgreSQL","Claude API","AWS","Docker","GraphQL","Redis","React Native","Storybook","GitHub Actions","Fintech","RAG Pipelines","Micro-frontends"].flatMap((t, i) => [
+            {["RL Environments","Agent Evals","Python Graders","LLM-as-Judge","Claude API","React 19","TypeScript","Next.js","Node.js","PostgreSQL","Docker","GitHub Actions","React Native","Fintech"].flatMap((t, i) => [
               <span key={`b-${i}`}>{t}</span>,
               <span key={`t-${i}`} className="sep">·</span>,
             ])}
@@ -212,31 +213,33 @@ export default function Home() {
         <div className="container">
           <div className="section-header">
             <span className="section-tag">01 - About</span>
-            <h2 className="section-title split-text">Engineering at<br /><em>fintech scale.</em></h2>
+            <h2 className="section-title split-text">From fintech scale<br /><em>to agent evals.</em></h2>
           </div>
           <div className="about-grid">
             <div className="about-text">
               <p className="about-lead">
-                I&apos;m Andrew, a Full Stack Product Engineer who has spent 6+ years building fintech
-                infrastructure that millions of Nigerians depend on daily. Currently at{" "}
-                <strong>Interswitch Group</strong>, Nigeria&apos;s largest payment network.
+                I&apos;m Andrew, a product engineer with 7 years of experience in banking, payments
+                and e-commerce. I lead the engineering team at <strong>AlafiaMart</strong>, and I
+                build the environments and graders used to evaluate AI agents.
               </p>
               <p className="about-body">
-                I&apos;ve architected high-availability systems across <strong>Interswitch Group</strong>,{" "}
-                <strong>Access Bank</strong> (50M+ customers), and <strong>Africa Prudential</strong> — solving
-                hard problems in real-time payment processing, distributed state management, and
-                performance under load. I own entire frontend architectures, design systems, and
-                engineering standards — not just features.
+                At <strong>Turing</strong> I design RL benchmark tasks for AI coding and research
+                agents: a sandboxed environment, input data, and a Python grader of 40 to 55 checks
+                that writes a weighted reward. I read agent trajectories to find failure modes and
+                reward hacks, then rework the task so single-agent, multi-agent and no-plan runs
+                separate on the hard part of the work. At <strong>Mercor</strong> I record expert
+                engineering workflows that train and test computer-use agents.
               </p>
               <p className="about-body">
-                I practice <strong>AI-native product development</strong>: I&apos;ve built production
-                LLM pipelines with Claude, designed AI-assisted financial workflows, and integrate
-                generative AI into product UX decisions — not just API calls. I hold certifications
-                from Anthropic, OpenAI, and Oracle, and founded <strong>Steward</strong>, a React Native
-                finance app with Claude-powered AI reporting.
+                Before that I spent close to three years at <strong>Interswitch Group</strong>, and
+                worked at <strong>Access Bank</strong> (50M+ customers) and{" "}
+                <strong>Africa Prudential</strong>. I ship LLM features in production with structured
+                outputs, validation and fallbacks, and I built <strong>Steward</strong>, a React Native
+                finance app with Claude-powered reporting.
               </p>
               <div className="about-certs">
                 <span className="cert-pill">Oracle OCI Gen AI Pro</span>
+                <span className="cert-pill">Oracle OCI Data Science Pro</span>
                 <span className="cert-pill">Oracle AI Vector Search Pro</span>
                 <span className="cert-pill">OpenAI Prompt Engineering</span>
                 <span className="cert-pill">Scrum Certified</span>
@@ -261,8 +264,8 @@ export default function Home() {
                   <span className="tag">Node.js</span>
                   <span className="tag">PostgreSQL</span>
                   <span className="tag">Claude API</span>
-                  <span className="tag">AWS</span>
-                  <span className="tag">Fintech</span>
+                  <span className="tag">Python</span>
+                  <span className="tag">Agent Evals</span>
                 </div>
               </div>
             </div>
@@ -279,12 +282,12 @@ export default function Home() {
           </div>
           <div className="skills-grid">
             {[
-              { icon: "⚡", title: "Frontend Architecture", desc: "React 18, TypeScript, Next.js 15, micro-frontend patterns, component library design, rendering strategies (SSR/ISR/CSR)" },
-              { icon: "🏗️", title: "Design Systems", desc: "Component library architecture from scratch, Storybook, design tokens, multi-product consistency — adopted across 3+ product lines at Interswitch" },
-              { icon: "🤖", title: "AI-Native Development", desc: "Claude API, OpenAI API, RAG pipeline architecture, LLM orchestration, AI-assisted UX workflows, Oracle OCI Generative AI, prompt engineering at production scale" },
-              { icon: "🔧", title: "Backend & APIs", desc: "Node.js, Express, FastAPI, PostgreSQL, MongoDB, Redis, REST & GraphQL, JWT auth, payment gateway integrations (Interswitch, Paystack)" },
-              { icon: "☁️", title: "Cloud & DevOps", desc: "AWS (Lambda, S3, EC2), Docker, GitHub Actions CI/CD, Vercel, performance monitoring with New Relic & Sentry, infrastructure-as-code" },
-              { icon: "📱", title: "Mobile & Performance", desc: "React Native (iOS + Android), bundle optimisation, Webpack/Vite profiling, code splitting, lazy loading — 35% load time reduction in production" },
+              { icon: "🧪", title: "RL Environments & Agent Evals", desc: "Benchmark task design for coding and research agents, Python and pytest graders, weighted rewards, LLM-as-judge rubrics, Docker sandboxes, single vs multi-agent difficulty calibration" },
+              { icon: "🔍", title: "Trajectory Analysis & Grader QA", desc: "Reading agent run logs for failure modes and reward hacking, closing grader exploits, offline replay that re-scores saved outputs before paid runs, quality-gate review loops" },
+              { icon: "🤖", title: "AI-Native Development", desc: "Claude API, OpenAI API, structured outputs with validation and fallbacks, RAG pipelines, consent-gated LLM assistants, Oracle OCI Generative AI and Data Science" },
+              { icon: "⚡", title: "Frontend & Design Systems", desc: "React 19, TypeScript, Next.js 16, TanStack Query, Zustand, Storybook component libraries adopted by four product teams at Interswitch" },
+              { icon: "🔧", title: "Backend & Data", desc: "Python, Node.js, NestJS, FastAPI, PostgreSQL, Redis, Meilisearch, REST & GraphQL, OpenAPI-generated clients, payment integrations (Interswitch, Paystack)" },
+              { icon: "☁️", title: "Cloud, CI & Mobile", desc: "Docker, GitHub Actions CI/CD, AWS, Vercel, Sentry, React Native (iOS + Android), 35% bundle load time reduction in production" },
             ].map((s) => (
               <div key={s.title} className="skill-category">
                 <div className="skill-icon">{s.icon}</div>
@@ -306,24 +309,94 @@ export default function Home() {
           <div className="timeline">
             <div className="timeline-item">
               <div className="timeline-left">
-                <span className="timeline-year">2023 - Present</span>
+                <span className="timeline-year">Jul 2026 - Present</span>
                 <div className="timeline-dot current" />
+              </div>
+              <div className="timeline-content">
+                <div className="timeline-header">
+                  <h3 className="timeline-role">AI Benchmark Engineer (contract)</h3>
+                  <span className="timeline-company">Turing</span>
+                  <span className="timeline-badge">RL Environments · Agent Evaluation</span>
+                </div>
+                <ul className="timeline-bullets">
+                  <li>Design benchmark tasks and RL environments that evaluate AI coding and research agents: task spec, sandboxed Docker environment, input artifacts, and a <strong>Python grader of 40 to 55 checks</strong> that writes a weighted reward</li>
+                  <li>Calibrate difficulty across single-agent, multi-agent and no-plan runs, reworking tasks until the score reflects the hard part of the work (for example <strong>0.45 single-agent vs 0.85 multi-agent</strong>)</li>
+                  <li>Read agent trajectories to find failure modes and reward hacks, close grader exploits, and make checker errors invalidate a run instead of silently scoring it 0</li>
+                  <li>Built a local replay tool that re-scores saved agent output (deterministic checks plus recorded LLM-judge scores), so grader changes are tested before paid runs</li>
+                  <li>Tasks span FDA guidance, SEC filings, energy data, clinical nursing, vehicle recalls, public health and licensing, each through multiple quality-gate review rounds</li>
+                </ul>
+                <div className="timeline-stack">
+                  <span>Python</span><span>pytest</span><span>Docker</span><span>LLM-as-Judge</span>
+                  <span>Multi-agent Orchestration</span><span>Reward Design</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="timeline-item">
+              <div className="timeline-left">
+                <span className="timeline-year">Oct 2026 - Present</span>
+                <div className="timeline-dot current" />
+              </div>
+              <div className="timeline-content">
+                <div className="timeline-header">
+                  <h3 className="timeline-role">Software Engineer, AI Annotation (contract)</h3>
+                  <span className="timeline-company">Mercor</span>
+                  <span className="timeline-badge">Computer-use Agent Data</span>
+                </div>
+                <ul className="timeline-bullets">
+                  <li>Record real engineering tasks (React bug fixes, PostgreSQL query tuning, Git merge conflicts, debugging, API reliability) used to <strong>train and test AI agents that operate a computer</strong></li>
+                  <li>Design each task with a realistic starting state, named constraints and narrated reasoning, so the demonstration captures expert judgment rather than keystrokes</li>
+                </ul>
+                <div className="timeline-stack">
+                  <span>VS Code</span><span>pgAdmin</span><span>Bruno</span><span>Git</span><span>Linear</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="timeline-item">
+              <div className="timeline-left">
+                <span className="timeline-year">Jul 2026 - Present</span>
+                <div className="timeline-dot current" />
+              </div>
+              <div className="timeline-content">
+                <div className="timeline-header">
+                  <h3 className="timeline-role">Team Lead</h3>
+                  <span className="timeline-company">AlafiaMart</span>
+                  <span className="timeline-badge">Grocery &amp; Supplement Marketplace</span>
+                </div>
+                <ul className="timeline-bullets">
+                  <li>Joined as Senior Software Engineer and Front-End Architect; built the storefront and admin portal from the first commit with Next.js 16, React 19 and TypeScript</li>
+                  <li>Built the storefront&apos;s <strong>LLM dietary assistant</strong>: it asks permission before using a customer&apos;s profile or order history, and guests get a limited number of questions</li>
+                  <li>Wrote <strong>339 Jest and React Testing Library tests</strong>, set up GitHub Actions to typecheck, lint, test and build every pull request, and Docker-based deploys</li>
+                  <li>Set up the initial NestJS backend (PostgreSQL, Redis, Meilisearch), reviewed and merged around 50 pull requests, and wrote the front-end onboarding guide</li>
+                </ul>
+                <div className="timeline-stack">
+                  <span>Next.js</span><span>TypeScript</span><span>TanStack Query</span><span>Zustand</span>
+                  <span>NestJS</span><span>PostgreSQL</span><span>GitHub Actions</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="timeline-item">
+              <div className="timeline-left">
+                <span className="timeline-year">2023 - 2026</span>
+                <div className="timeline-dot" />
               </div>
               <div className="timeline-content">
                 <div className="timeline-header">
                   <h3 className="timeline-role">Senior Software Engineer</h3>
                   <span className="timeline-company">Interswitch Group</span>
-                  <span className="timeline-badge">30M+ Daily Transactions</span>
+                  <span className="timeline-badge">Payments</span>
                 </div>
                 <ul className="timeline-bullets">
-                  <li>Architected React + TypeScript component library adopted across <strong>3+ payment product lines</strong> — 40% fewer production bugs, 30% faster team onboarding</li>
-                  <li>Reduced bundle load time <strong>35%</strong> via code splitting, lazy loading, and Vite/Webpack profiling on Nigeria&apos;s highest-traffic payment platform</li>
-                  <li>Integrated Claude API into internal tooling to automate transaction reconciliation reporting — cut analyst review time by 60%</li>
-                  <li>Led 5-engineer team across payment gateway and energy marketplace platforms; set architectural standards still in use today</li>
+                  <li>Built a shared, accessible React component library documented in Storybook that <strong>four product teams</strong> adopted; bundle load time dropped <strong>35%</strong></li>
+                  <li>Shipped a production feature on the <strong>Anthropic API</strong> with structured outputs, validation and a fallback path</li>
+                  <li>Built WebSocket payment confirmation handling successful, failed, cancelled and reversed payments, plus tools to reconcile live events against the main records</li>
+                  <li>Introduced Jest, React Testing Library and Cypress standards (about 40% fewer production bugs); mentored five engineers</li>
                 </ul>
                 <div className="timeline-stack">
-                  <span>React</span><span>TypeScript</span><span>Next.js</span><span>Redux Toolkit</span>
-                  <span>Storybook</span><span>Jest</span><span>Cypress</span><span>Docker</span>
+                  <span>React</span><span>TypeScript</span><span>Next.js</span><span>Anthropic API</span>
+                  <span>Storybook</span><span>Jest</span><span>Cypress</span><span>WebSockets</span>
                 </div>
               </div>
             </div>
@@ -342,7 +415,7 @@ export default function Home() {
                 <ul className="timeline-bullets">
                   <li>Migrated legacy investment portal to React/TypeScript SPA, achieving <strong>50% faster load times</strong> and 20% lift in user engagement</li>
                   <li>Built full-stack applicant management platform (Node.js + PostgreSQL) processing <strong>10,000+ applications/year</strong></li>
-                  <li>Shipped GitHub Actions CI/CD pipeline adopted org-wide — 30% fewer production incidents within 3 months</li>
+                  <li>Shipped GitHub Actions CI/CD pipeline adopted org-wide, 30% fewer production incidents within 3 months</li>
                 </ul>
                 <div className="timeline-stack">
                   <span>React</span><span>TypeScript</span><span>Redux</span><span>Material-UI</span>
@@ -363,8 +436,8 @@ export default function Home() {
                   <span className="timeline-badge">Africa&apos;s Largest Bank · 50M+ Customers</span>
                 </div>
                 <ul className="timeline-bullets">
-                  <li>Built loan application portal with real-time processing, JWT auth, and fraud checks — served <strong>50M+ account holders</strong></li>
-                  <li>Optimised React/TypeScript banking dashboards — <strong>25% reduction in API response times</strong> under high concurrency</li>
+                  <li>Built loan application portal with real-time processing, JWT auth, and fraud checks, served <strong>50M+ account holders</strong></li>
+                  <li>Optimised React/TypeScript banking dashboards, <strong>25% reduction in API response times</strong> under high concurrency</li>
                   <li>Shipped <em>Swiftpay</em>, a cross-platform React Native payments app integrating Interswitch &amp; Paystack for Africa&apos;s largest retail bank</li>
                 </ul>
                 <div className="timeline-stack">
@@ -474,12 +547,12 @@ export default function Home() {
                   <h3 className="cs-title">Energy Marketplace</h3>
                   <p className="cs-tagline">&quot;Smart energy, true freedom.&quot;</p>
                   <p className="cs-desc">
-                    Nigeria&apos;s premier solar financing marketplace — built and architected at{" "}
+                    Nigeria&apos;s premier solar financing marketplace, built and architected at{" "}
                     <strong>Interswitch Group</strong>. A complete platform enabling homeowners and businesses to
                     purchase solar equipment and access flexible financing for full system installations.
                   </p>
                   <p className="cs-desc">
-                    Architected the entire frontend from blank slate — product catalogue, energy calculator,
+                    Architected the entire frontend from blank slate: product catalogue, energy calculator,
                     vendor marketplace, installation booking, and financing flows.
                   </p>
                   <div className="cs-impact-row cs-impact-row-energy">
@@ -587,12 +660,12 @@ export default function Home() {
                   <h3 className="cs-title">UiLand</h3>
                   <p className="cs-tagline">&quot;Discover the best mobile &amp; web design inspiration.&quot;</p>
                   <p className="cs-desc">
-                    Africa&apos;s largest mobile design reference library — a <strong>Mobbin alternative</strong>
+                    Africa&apos;s largest mobile design reference library, a <strong>Mobbin alternative</strong>
                     built for the global design community. Designers browse 50,000+ real in-production
                     screens from iOS, Android, and web apps across Africa and worldwide.
                   </p>
                   <p className="cs-desc">
-                    Brought in as freelance frontend engineer to architect and ship the full platform —
+                    Brought in as freelance frontend engineer to architect and ship the full platform:
                     from search and filtering infrastructure to app screen browser, components
                     library, and a blazing-fast UI that serves designers at top companies daily.
                   </p>
@@ -625,6 +698,27 @@ export default function Home() {
             <div className="op-line" />
           </div>
           <div className="other-projects-grid">
+            <div className="op-card">
+              <div className="op-card-top" style={{ background: "linear-gradient(135deg, #0b1120 0%, #13203d 100%)" }}>
+                <div className="op-mockup">
+                  <div className="mockup-bar"><span /><span /><span /></div>
+                  <div className="mockup-content" style={{ padding: "12px", display: "flex", flexDirection: "column", gap: "7px", fontFamily: "ui-monospace, monospace", fontSize: "9px", color: "rgba(226,232,240,0.85)" }}>
+                    <div>single_agent <span style={{ color: "#fbbf24" }}>0.45</span></div>
+                    <div>multi_agent&nbsp; <span style={{ color: "#34d399" }}>0.85</span></div>
+                    <div>no_plan&nbsp;&nbsp;&nbsp;&nbsp; <span style={{ color: "#fbbf24" }}>0.41</span></div>
+                    <div style={{ height: "6px", width: "45%", background: "rgba(251,191,36,0.45)", borderRadius: "3px" }} />
+                    <div style={{ height: "6px", width: "85%", background: "rgba(52,211,153,0.45)", borderRadius: "3px" }} />
+                  </div>
+                </div>
+              </div>
+              <div className="op-info">
+                <div className="op-tags"><span className="op-tag">Turing</span><span className="op-tag">RL / Evals</span></div>
+                <h3 className="op-title">Agent Benchmark Graders</h3>
+                <p className="op-desc">RL tasks for coding and research agents with 40 to 55 check Python graders, weighted rewards and LLM-judge rubrics, plus an offline replay tool that re-scores saved trajectories before paid runs.</p>
+                <div className="op-stack"><span>Python</span><span>pytest</span><span>Docker</span><span>LLM-as-Judge</span></div>
+              </div>
+            </div>
+
             <div className="op-card">
               <div className="op-card-top ds-bg">
                 <div className="op-mockup">
@@ -659,7 +753,7 @@ export default function Home() {
               <div className="op-info">
                 <div className="op-tags"><span className="op-tag">Access Bank</span><span className="op-tag">FinTech</span></div>
                 <h3 className="op-title">Swiftpay</h3>
-                <p className="op-desc">Cross-platform React Native payments app integrating Interswitch &amp; Paystack for Africa&apos;s largest bank — 50M+ customers.</p>
+                <p className="op-desc">Cross-platform React Native payments app integrating Interswitch &amp; Paystack for Africa&apos;s largest bank, 50M+ customers.</p>
                 <div className="op-stack"><span>React Native</span><span>TypeScript</span><span>Node.js</span></div>
               </div>
             </div>
@@ -715,7 +809,7 @@ export default function Home() {
             <h2 className="contact-title split-text">Let&apos;s build<br /><em>something great.</em></h2>
             <p className="contact-sub">
               Actively seeking relocation to the <strong>Netherlands, Germany, or Portugal</strong>.
-              Open to senior full-stack, fintech product, or AI-native engineering roles.
+              Open to senior full-stack, AI evaluation and RL environment engineering, or AI-native product roles.
             </p>
             <div className="contact-links">
               <a href="mailto:andrewurom@gmail.com" className="contact-email magnetic">
